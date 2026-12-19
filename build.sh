@@ -126,7 +126,7 @@ if [ $KSU_ENABLE -eq 1 ]; then
     # - patch_sucompat.py 锚点已对新版 sucompat.c 核验，仍精确匹配。
     # Update BAKASU_COMMIT when bumping BakaSU.
     # 上游 setup.sh 会在 drivers/ 下建立 kernelsu 软链接，并追加 CONFIG_KSU 的 Makefile/Kconfig 条目。
-    BAKASU_COMMIT="${BAKASU_COMMIT:-963810b7a14406599ced98b8d64107921b01a951}"
+    BAKASU_COMMIT="${BAKASU_COMMIT:-3048ad8f707e6b72bb9f49da910a1a8e703f085a}"
     curl -LSs "https://raw.githubusercontent.com/Baka-SU/BakaSU/main/kernel/setup.sh" | bash -s "$BAKASU_COMMIT"
 
     # BakaSU 上游 sucompat 的 SUSFS 版 ksu_handle_faccessat 仍缺少 uid 校验，
